@@ -1,0 +1,70 @@
+replicates finished 12-08 07:12:39
+wake seed 1 done 07:12:43
+wake seed 2 done 07:12:46
+wake seed 3 done 07:12:48
+rep1 wake done 07:12:48
+wake seed 1 done 07:12:51
+wake seed 2 done 07:12:53
+wake seed 3 done 07:12:56
+rep2 wake done 07:12:56
+wake seed 1 done 07:12:58
+wake seed 2 done 07:13:01
+wake seed 3 done 07:13:03
+rep3 wake done 07:13:03
+wake seed 1 done 07:13:06
+wake seed 2 done 07:13:08
+wake seed 3 done 07:13:11
+rep4 wake done 07:13:11
+rep5 wake 건너뜀(모델이나 측정이 없다)
+rep6 wake 건너뜀(모델이나 측정이 없다)
+rep7 wake 건너뜀(모델이나 측정이 없다)
+rep8 wake 건너뜀(모델이나 측정이 없다)
+rep9 wake 건너뜀(모델이나 측정이 없다)
+night all done 12-08 07:13:11
+07시 12분~13분의 'wake done' 줄은 GPU 를 열지 못한 헛돈 실행이다(결과 파일 없음). 아래가 다시 돌린 것이다. 12-08 15:12:25
+wake seed 1 done 15:14:31
+wake seed 2 done 15:16:37
+wake seed 3 done 15:18:43
+results/conveyor_act/rep1/wake_blackout.csv 시드 1~3 있음
+rep1 wake done 15:18:43
+wake seed 1 done 15:20:49
+wake seed 2 done 15:22:54
+wake seed 3 done 15:25:00
+results/conveyor_act/rep2/wake_blackout.csv 시드 1~3 있음
+rep2 wake done 15:25:00
+wake seed 1 done 15:27:06
+wake seed 2 done 15:29:12
+wake seed 3 done 15:31:17
+results/conveyor_act/rep3/wake_blackout.csv 시드 1~3 있음
+rep3 wake done 15:31:17
+wake seed 1 done 15:33:23
+wake seed 2 done 15:35:29
+wake seed 3 done 15:37:35
+results/conveyor_act/rep4/wake_blackout.csv 시드 1~3 있음
+rep4 wake done 15:37:35
+wake seed 1 done 15:39:41
+wake seed 2 done 15:41:47
+wake seed 3 done 15:43:52
+results/conveyor_act/rep5/wake_blackout.csv 시드 1~3 있음
+rep5 wake done 15:43:52
+wake seed 1 done 15:45:58
+wake seed 2 done 15:48:04
+wake seed 3 done 15:50:09
+results/conveyor_act/rep6/wake_blackout.csv 시드 1~3 있음
+rep6 wake done 15:50:09
+wake seed 1 done 15:52:15
+wake seed 2 done 15:54:21
+wake seed 3 done 15:56:26
+results/conveyor_act/rep7/wake_blackout.csv 시드 1~3 있음
+rep7 wake done 15:56:26
+wake seed 1 done 15:58:32
+wake seed 2 done 16:00:38
+wake seed 3 done 16:02:43
+results/conveyor_act/rep8/wake_blackout.csv 시드 1~3 있음
+rep8 wake done 16:02:43
+wake seed 1 done 16:04:49
+wake seed 2 done 16:06:54
+wake seed 3 done 16:09:00
+results/conveyor_act/rep9/wake_blackout.csv 시드 1~3 있음
+rep9 wake done 16:09:00
+resume all done 12-08 16:09:00

@@ -1,0 +1,2 @@
+mode,adapt_c,last_action,delay_steps,delay_ms,drop,seed,thresh_m,episodes,successes,success_rate,ci95_low,ci95_high,early_term_rate,median_min_dist_m
+none,,applied,0,0,0.0,0,0.02,1024,1024,1.0,0.9963,1.0,0.0,0.0006

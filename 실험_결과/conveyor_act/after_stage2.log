@@ -1,0 +1,10 @@
+stage2 ended 21:42:42
+v2 pass check (지연 0 에서 90% 이상): 1
+render delay0: [RENDER] delay=0ms assume=0 chunk_H=32 seed=0 min_dist=0.001m success=True t_succ=107 ended=None frames=180 21:43:31
+PREVIEW1 shown 21:43:32
+render unknown: [RENDER] delay=100ms assume=0 chunk_H=32 seed=0 min_dist=0.323m success=False t_succ=-1 ended=(138, True) frames=153 21:44:20
+render known: [RENDER] delay=100ms assume=true chunk_H=32 seed=0 min_dist=0.005m success=True t_succ=118 ended=(250, False) frames=265 21:45:13
+/home/hsgawbi/Desktop/idea/본선/영상/미리보기/미리보기_새모델_지연비교.mp4: 222장, 8.9초, 끝 스텝 158, 지연 없음=집음 107, 0.1초 지연, 모름=놓침 138, 0.1초 지연, 값을 앎=집음 118
+PREVIEW2 shown 21:46:05
+stage3 start 21:46:05
+stage3 exit 0 22:20:02

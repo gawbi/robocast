@@ -1,0 +1,17 @@
+Traceback (most recent call last):
+  File "/home/hsgawbi/Desktop/idea/act_train.py", line 46, in <module>
+    ds = [torch.load(x) for x in args.data]
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/hsgawbi/Desktop/idea/act_train.py", line 46, in <listcomp>
+    ds = [torch.load(x) for x in args.data]
+          ^^^^^^^^^^^^^
+  File "/home/hsgawbi/isaaclab_ws/venv/lib/python3.11/site-packages/torch/serialization.py", line 1479, in load
+    with _open_file_like(f, "rb") as opened_file:
+         ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/hsgawbi/isaaclab_ws/venv/lib/python3.11/site-packages/torch/serialization.py", line 759, in _open_file_like
+    return _open_file(name_or_buffer, mode)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/hsgawbi/isaaclab_ws/venv/lib/python3.11/site-packages/torch/serialization.py", line 740, in __init__
+    super().__init__(open(name, mode))
+                     ^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: 'results/conveyor_act/rep5/expert_data.pt'

@@ -1,0 +1,5 @@
+arm,kind,D,W,L,onset_max,seed,thresh_m,episodes,successes,success_rate,ci95_low,ci95_high,early_term_rate,median_t_succ,hit_rate,down_frac,mean_age_down,local_chunks,frozen_frac
+ride,ride,0,0,0,1,0,0.02,1024,1018,0.9941,0.9873,0.9973,0.001,47,0.0,0.0,0.0,0,0.0
+localonly:2,localonly,2,0,0,1,0,0.02,1024,764,0.7461,0.7185,0.7718,0.0732,78,1.0,1.0,2.5,126942,0.0
+localonly:3,localonly,3,0,0,1,0,0.02,1024,262,0.2559,0.2301,0.2835,0.1162,-1,1.0,1.0,4.0,84874,0.0
+localonly:5,localonly,5,0,0,1,0,0.02,1024,10,0.0098,0.0053,0.0179,0.2305,-1,1.0,1.0,7.0,50122,0.0

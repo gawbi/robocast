@@ -1,0 +1,100 @@
+replicate_all start: 1 2 3 4 5 6 7 8 9 12-07 22:30:52
+rep1 start 22:38:12
+rep1 trained 23:54:33
+/dev/nvme0n1p2  190G  177G  3.1G  99% /
+pilot: episodes 1024 successes 1024 median t_succ 116.0 onset_max 126
+rep1 delay done 00:13:56
+rep1 done 00:28:01
+rep2 start 00:28:01
+rep2 trained 01:43:53
+/dev/nvme0n1p2  190G  177G  3.1G  99% /
+pilot: episodes 1024 successes 1024 median t_succ 115.0 onset_max 125
+rep2 delay done 02:03:28
+rep2 done 02:17:33
+rep3 start 02:17:33
+rep3 trained 03:33:23
+/dev/nvme0n1p2  190G  177G  3.1G  99% /
+pilot: episodes 1024 successes 1024 median t_succ 116.0 onset_max 126
+rep3 delay done 03:52:55
+rep3 done 04:06:59
+rep4 start 04:06:59
+rep4 trained 05:22:43
+/dev/nvme0n1p2  190G  177G  3.2G  99% /
+pilot: episodes 1024 successes 1024 median t_succ 116.0 onset_max 126
+rep4 delay done 05:41:55
+rep4 done 05:55:58
+rep5 start 05:55:58
+rep5 trained 07:11:51
+/dev/nvme0n1p2  190G  177G  3.3G  99% /
+Traceback (most recent call last):
+  File "<stdin>", line 3, in <module>
+FileNotFoundError: [Errno 2] No such file or directory: 'results/conveyor_act/rep5/pilot_seed0_episodes.csv'
+rep5 FAILED 12-08 07:11:53 (마지막 로그: results/conveyor_act/rep5/pilot_seed0.log)
+rep6 start 07:11:53
+rep6 FAILED 12-08 07:11:57 (마지막 로그: results/conveyor_act/rep6/train_v0.log)
+rep7 start 07:11:57
+rep7 FAILED 12-08 07:12:00 (마지막 로그: results/conveyor_act/rep7/train_v0.log)
+rep8 start 07:12:00
+rep8 FAILED 12-08 07:12:03 (마지막 로그: results/conveyor_act/rep8/train_v0.log)
+rep9 start 07:12:03
+rep9 FAILED 12-08 07:12:07 (마지막 로그: results/conveyor_act/rep9/train_v0.log)
+rep5 다시 시도 12-08 07:12:07
+rep5 start 07:12:07
+rep5 FAILED 12-08 07:12:10 (마지막 로그: results/conveyor_act/rep5/train_v0.log)
+rep6 다시 시도 12-08 07:12:10
+rep6 start 07:12:10
+rep6 FAILED 12-08 07:12:14 (마지막 로그: results/conveyor_act/rep6/train_v0.log)
+rep7 다시 시도 12-08 07:12:14
+rep7 start 07:12:14
+rep7 FAILED 12-08 07:12:17 (마지막 로그: results/conveyor_act/rep7/train_v0.log)
+rep8 다시 시도 12-08 07:12:17
+rep8 start 07:12:17
+rep8 FAILED 12-08 07:12:21 (마지막 로그: results/conveyor_act/rep8/train_v0.log)
+rep9 다시 시도 12-08 07:12:21
+rep9 start 07:12:21
+rep9 FAILED 12-08 07:12:24 (마지막 로그: results/conveyor_act/rep9/train_v0.log)
+all done 12-08 07:12:24
+resume start 12-08 07:18:40
+driver overlay: 커널 모듈 580.178.04, 시스템 라이브러리 580.196.07 -> /home/hsgawbi/isaaclab_ws/driver_overlay_580.178.04/root/usr/lib/x86_64-linux-gnu 를 쓴다
+rep5 start 07:18:40
+rep5: 학습은 끝나 있다. act_policy.pt 로 측정만 한다
+/dev/nvme0n1p2  190G  178G  2.4G  99% /
+pilot: episodes 1024 successes 1024 median t_succ 115.0 onset_max 125
+results/conveyor_act/rep5/final_delay.csv 시드 1~3 있음
+rep5 delay done 07:37:51
+results/conveyor_act/rep5/final_blackout.csv 시드 1~3 있음
+rep5 done 07:51:53
+replicate_all start: 6 7 8 9 12-08 07:51:53
+rep6 start 07:51:53
+rep6 trained 09:07:36
+/dev/nvme0n1p2  190G  178G  2.4G  99% /
+pilot: episodes 1024 successes 1024 median t_succ 116.0 onset_max 126
+results/conveyor_act/rep6/final_delay.csv 시드 1~3 있음
+rep6 delay done 09:27:12
+results/conveyor_act/rep6/final_blackout.csv 시드 1~3 있음
+rep6 done 09:41:22
+rep7 start 09:41:22
+rep7 trained 10:57:25
+/dev/nvme0n1p2  190G  178G  2.4G  99% /
+pilot: episodes 1024 successes 1024 median t_succ 116.0 onset_max 127
+results/conveyor_act/rep7/final_delay.csv 시드 1~3 있음
+rep7 delay done 11:17:34
+results/conveyor_act/rep7/final_blackout.csv 시드 1~3 있음
+rep7 done 11:31:48
+rep8 start 11:31:48
+rep8 trained 12:48:02
+/dev/nvme0n1p2  190G  178G  2.3G  99% /
+pilot: episodes 1024 successes 1024 median t_succ 116.0 onset_max 126
+results/conveyor_act/rep8/final_delay.csv 시드 1~3 있음
+rep8 delay done 13:07:48
+results/conveyor_act/rep8/final_blackout.csv 시드 1~3 있음
+rep8 done 13:22:00
+rep9 start 13:22:00
+rep9 trained 14:38:17
+/dev/nvme0n1p2  190G  178G  2.3G  99% /
+pilot: episodes 1024 successes 1024 median t_succ 116.0 onset_max 126
+results/conveyor_act/rep9/final_delay.csv 시드 1~3 있음
+rep9 delay done 14:58:14
+results/conveyor_act/rep9/final_blackout.csv 시드 1~3 있음
+rep9 done 15:12:25
+all done 12-08 15:12:25

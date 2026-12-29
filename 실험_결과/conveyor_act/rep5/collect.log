@@ -1,0 +1,68 @@
+[INFO][AppLauncher]: Using device: cuda:0
+[INFO][AppLauncher]: Loading experience file: /home/hsgawbi/isaaclab_ws/IsaacLab/apps/isaaclab.python.headless.kit
+Loading user config located at: '/home/hsgawbi/irc2026/.venv-isaacsim/lib/python3.11/site-packages/isaacsim/kit/data/Kit/Isaac-Sim/5.1/user.config.json'
+[Info] [carb] Logging to file: /home/hsgawbi/irc2026/.venv-isaacsim/lib/python3.11/site-packages/isaacsim/kit/logs/Kit/Isaac-Sim/5.1/kit_20261208_071207.log
+2026-12-07T22:12:07Z [58ms] [Warning] [omni.usd_config.extension] Enable omni.materialx.libs extension to use MaterialX
+2026-12-07T22:12:07Z [370ms] [Warning] [carb] Acquiring non optional plugin interface which is not listed as dependency: [omni::physx::IPhysxBenchmarks v1.0] (plugin: <default plugin>), by client: omni.physics.physx.plugin. Add it to CARB_PLUGIN_IMPL_DEPS() macro of a client.
+2026-12-07T22:12:07Z [375ms] [Warning] [omni.isaac.dynamic_control] omni.isaac.dynamic_control is deprecated as of Isaac Sim 4.5. No action is needed from end-users.
+2026-12-07T22:12:07Z [504ms] [Error] [omni.physx.tensors.plugin] CUDA error: forward compatibility was attempted on non supported HW: ../../../extensions/runtime/source/omni.physx.tensors/plugins/gpu/CudaCommon.h: 111
+2026-12-07T22:12:07Z [504ms] [Error] [omni.physx.tensors.plugin] Failed to create primary CUDA context
+Warp CUDA error 804: forward compatibility was attempted on non supported HW (in function init_cuda_driver, /builds/omniverse/warp/warp/native/cuda_util.cpp:266)
+Warp CUDA error 3: initialization error (in function cuda_device_get_count, /builds/omniverse/warp/warp/native/warp.cu:1769)
+2026-12-07T22:12:09Z [1,949ms] [Error] [omni.gpucompute-cuda.plugin] CUDA error in createContext: forward compatibility was attempted on non supported HW: ../../../source/plugins/omni.gpucompute-cuda/GpuCompute-Cuda.cpp: 179 (device 223746320)
+2026-12-07T22:12:09Z [1,981ms] [Error] [carb.cudainterop.plugin] Could not initialize NVML: return code 18 (NVML_ERROR_LIB_RM_VERSION_MISMATCH: RM detects a driver/library version mismatch.)
+2026-12-07T22:12:09Z [1,986ms] [Error] [carb.cudainterop.plugin] Could not initialize NVML: return code 18 (NVML_ERROR_LIB_RM_VERSION_MISMATCH: RM detects a driver/library version mismatch.)
+2026-12-07T22:12:09Z [2,126ms] [Warning] [gpu.foundation.plugin] Skipping unsupported non-NVIDIA GPU: AMD Radeon 890M Graphics (RADV GFX1150)
+2026-12-07T22:12:09Z [2,126ms] [Warning] [gpu.foundation.plugin] Skipping unsupported non-NVIDIA GPU: AMD Radeon 890M Graphics (RADV GFX1150)
+
+|---------------------------------------------------------------------------------------------|
+| Driver Version: 6402008       | Graphics API: Vulkan
+|=============================================================================================|
+| GPU | Name                             | Active | LDA | GPU Memory | Vendor-ID | LUID       |
+|     |                                  |        |     |            | Device-ID | UUID       |
+|     |                                  |        |     |            | Bus-ID    |            |
+|---------------------------------------------------------------------------------------------|
+| 0   | AMD Radeon 890M Graphics (RADV.. |        |     | 10705   MB | 1002      | 0          |
+|     |                                  |        |     |            | 150e      | 00000000.. |
+|     |                                  |        |     |            | 5         |            |
+|=============================================================================================|
+| OS: 24.04.5 LTS (Noble Numbat) ubuntu, Version: 24.04.5, Kernel: 7.0.0-44-generic
+| XServer Vendor: The X.Org Foundation, XServer Version: 12101011 (1.21.1.11)
+| Processor: AMD Ryzen AI 9 365 w/ Radeon 880M
+| Cores: 10 | Logical Cores: 20
+|---------------------------------------------------------------------------------------------|
+| Total Memory (MB): 31092 | Free Memory: 23347
+| Total Page/Swap (MB): 8191 | Free Page/Swap: 8191
+|---------------------------------------------------------------------------------------------|
+2026-12-07T22:12:09Z [2,127ms] [Error] [gpu.foundation.plugin] No device could be created. Some known system issues:
+- The driver is not installed properly and requires a clean re-install.
+- Your GPUs do not support RayTracing: DXR or Vulkan ray_tracing, or hardware is excluded due to performance.
+- The driver cannot enumerate any GPU: driver, display, TCC mode or a docker issue. For Vulkan, test it with Vulkaninfo tool from Vulkan SDK, instead of nvidia-smi.
+- For Ubuntu, it requires server-xorg-core 1.20.7+ and a display to work without --no-window.
+- For Linux dockers, the setup is not complete. Install the latest driver, xServer and NVIDIA container runtime.
+
+2026-12-07T22:12:09Z [2,132ms] [Error] [gpu.foundation.plugin] Invalid getDeviceInfo parameters.
+2026-12-07T22:12:09Z [2,132ms] [Warning] [omni.physx.foundation.plugin] PhysXFoundation: Couldn't get driver version, failed to getDeviceInfo
+2026-12-07T22:12:09Z [2,132ms] [Warning] [omni.physx.foundation.plugin] PhysXFoundation: Unable to get IGpuFoundation, GpuDevices or Graphics!
+2026-12-07T22:12:09Z [2,156ms] [Error] [carb.cudainterop.plugin] CUDA error 804: cudaErrorCompatNotSupportedOnDevice - forward compatibility was attempted on non supported HW)
+2026-12-07T22:12:09Z [2,156ms] [Error] [carb.cudainterop.plugin] Failed to get the CUDA device.
+2026-12-07T22:12:09Z [2,156ms] [Error] [carb.cudainterop.plugin] CUDA error 804: cudaErrorCompatNotSupportedOnDevice - forward compatibility was attempted on non supported HW)
+2026-12-07T22:12:09Z [2,156ms] [Error] [carb.cudainterop.plugin] Failed to set the CUDA device: 0
+2026-12-07T22:12:09Z [2,156ms] [Error] [omni.physx.plugin] No CUDA devices found
+2026-12-07T22:12:09Z [2,156ms] [Error] [omni.physx.plugin] Unable to create PxCudaContextManager!
+[INFO]: Parsing configuration from: isaaclab_tasks.manager_based.manipulation.conveyor_pick.conveyor_env_cfg:FrankaConveyorPickEnvCfg_PLAY
+Traceback (most recent call last):
+  File "/home/hsgawbi/Desktop/idea/chunk_collect.py", line 41, in <module>
+    env = gym.make(args.task, cfg=env_cfg)
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/hsgawbi/isaaclab_ws/venv/lib/python3.11/site-packages/gymnasium/envs/registration.py", line 734, in make
+    env = env_creator(**env_spec_kwargs)
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/hsgawbi/isaaclab_ws/IsaacLab/source/isaaclab/isaaclab/envs/manager_based_rl_env.py", line 77, in __init__
+    self.episode_length_buf = torch.zeros(cfg.scene.num_envs, device=cfg.sim.device, dtype=torch.long)
+                              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/hsgawbi/isaaclab_ws/venv/lib/python3.11/site-packages/torch/cuda/__init__.py", line 372, in _lazy_init
+    torch._C._cuda_init()
+RuntimeError: Unexpected error from cudaGetDeviceCount(). Did you run some cuda functions before calling NumCudaDevices() that might have already set an error? Error 804: forward compatibility was attempted on non supported HW
+2026-12-07T22:12:09Z [2,371ms] [Warning] [omni.physx.plugin] USD stage detach not called, holding a loose ptr to a stage!
+2026-12-07T22:12:09Z [2,457ms] [Warning] [carb] Recursive unloadAllPlugins() detected!

@@ -1,0 +1,606 @@
+[INFO][AppLauncher]: Using device: cuda:0
+[INFO][AppLauncher]: Loading experience file: /home/hsgawbi/isaaclab_ws/IsaacLab/apps/isaaclab.python.headless.kit
+Loading user config located at: '/home/hsgawbi/irc2026/.venv-isaacsim/lib/python3.11/site-packages/isaacsim/kit/data/Kit/Isaac-Sim/5.1/user.config.json'
+[Info] [carb] Logging to file: /home/hsgawbi/irc2026/.venv-isaacsim/lib/python3.11/site-packages/isaacsim/kit/logs/Kit/Isaac-Sim/5.1/kit_20261115_194255.log
+2026-11-15T10:42:55Z [54ms] [Warning] [omni.usd_config.extension] Enable omni.materialx.libs extension to use MaterialX
+2026-11-15T10:42:56Z [360ms] [Warning] [carb] Acquiring non optional plugin interface which is not listed as dependency: [omni::physx::IPhysxBenchmarks v1.0] (plugin: <default plugin>), by client: omni.physics.physx.plugin. Add it to CARB_PLUGIN_IMPL_DEPS() macro of a client.
+2026-11-15T10:42:56Z [366ms] [Warning] [omni.isaac.dynamic_control] omni.isaac.dynamic_control is deprecated as of Isaac Sim 4.5. No action is needed from end-users.
+2026-11-15T10:42:58Z [2,210ms] [Warning] [gpu.foundation.plugin] Skipping unsupported non-NVIDIA GPU: AMD Radeon 890M Graphics (RADV GFX1150)
+2026-11-15T10:42:58Z [2,210ms] [Warning] [gpu.foundation.plugin] Skipping unsupported non-NVIDIA GPU: AMD Radeon 890M Graphics (RADV GFX1150)
+
+|---------------------------------------------------------------------------------------------|
+| Driver Version: 580.178.04    | Graphics API: Vulkan
+|=============================================================================================|
+| GPU | Name                             | Active | LDA | GPU Memory | Vendor-ID | LUID       |
+|     |                                  |        |     |            | Device-ID | UUID       |
+|     |                                  |        |     |            | Bus-ID    |            |
+|---------------------------------------------------------------------------------------------|
+| 0   | NVIDIA GeForce RTX 5070 Laptop.. | Yes: 0 |     | 8151    MB | 10de      | 0          |
+|     |                                  |        |     |            | 2d18      | 40939022.. |
+|     |                                  |        |     |            | 4         |            |
+|---------------------------------------------------------------------------------------------|
+| 1   | AMD Radeon 890M Graphics (RADV.. |        |     | 10705   MB | 1002      | 0          |
+|     |                                  |        |     |            | 150e      | 00000000.. |
+|     |                                  |        |     |            | 5         |            |
+|=============================================================================================|
+| OS: 24.04.5 LTS (Noble Numbat) ubuntu, Version: 24.04.5, Kernel: 7.0.0-43-generic
+| XServer Vendor: The X.Org Foundation, XServer Version: 12101011 (1.21.1.11)
+| Processor: AMD Ryzen AI 9 365 w/ Radeon 880M
+| Cores: 10 | Logical Cores: 20
+|---------------------------------------------------------------------------------------------|
+| Total Memory (MB): 31093 | Free Memory: 24656
+| Total Page/Swap (MB): 8191 | Free Page/Swap: 8191
+|---------------------------------------------------------------------------------------------|
+2026-11-15T10:42:58Z [2,409ms] [Warning] [gpu.foundation.plugin] CPU performance profile is set to powersave. This profile sets the CPU to the lowest frequency reducing performance.
+2026-11-15T10:42:58Z [2,439ms] [Warning] [gpu.foundation.plugin] PCIe link width current (8) and maximum (16) for device 0 don't match.
+2026-11-15T10:42:58Z [2,439ms] [Warning] [gpu.foundation.plugin] IOMMU is enabled.
+2026-11-15T10:42:58Z [2,439ms] [Warning] [gpu.foundation.plugin] Detected IOMMU is enabled. Running CUDA peer-to-peer bandwidth and latency validation.
+Unidirectional P2P=Enabled Bandwidth (P2P Writes) Matrix (GB/s)
+   D\D     0 
+     0 300.32 
+P2P=Enabled Latency (P2P Writes) Matrix (us)
+   GPU     0 
+     0   2.07 
+
+   CPU     0 
+     0   2.23 
+[INFO]: Parsing configuration from: isaaclab_tasks.manager_based.manipulation.lift.config.franka.joint_pos_env_cfg:FrankaCubeLiftEnvCfg_PLAY
+
+[36m======================================================================================[0m
+[36m[1m[INFO][IsaacLab]: Logging to file: /tmp/isaaclab/logs/isaaclab_2026-11-15_19-42-58.log[0m
+[36m======================================================================================[0m
+
+[33m19:42:58 [simulation_context.py] WARNING: The `enable_external_forces_every_iteration` parameter in the PhysxCfg is set to False. If you are experiencing noisy velocities, consider enabling this flag. You may need to slightly increase the number of velocity iterations (setting it to 1 or 2 rather than 0), together with this flag, to improve the accuracy of velocity updates.[0m
+[INFO]: Base environment:
+	Environment device    : cuda:0
+	Environment seed      : 1
+	Physics step-size     : 0.01
+	Rendering step-size   : 0.02
+	Environment step-size : 0.02
+[INFO]: Time taken for scene creation : 2.280641 seconds
+[INFO]: Scene manager:  <class InteractiveScene>
+	Number of environments: 512
+	Environment spacing   : 2.5
+	Source prim name      : /World/envs/env_0
+	Global prim paths     : []
+	Replicate physics     : True
+[INFO]: Starting the simulation. This may take a few seconds. Please wait...
+[INFO]: Time taken for simulation start : 0.559983 seconds
+[INFO] Command Manager:  <CommandManager> contains 1 active terms.
++------------------------------------------+
+|           Active Command Terms           |
++-------+-------------+--------------------+
+| Index | Name        |        Type        |
++-------+-------------+--------------------+
+|   0   | object_pose | UniformPoseCommand |
++-------+-------------+--------------------+
+
+[INFO] Event Manager:  <EventManager> contains 1 active terms.
++--------------------------------------+
+| Active Event Terms in Mode: 'reset'  |
++---------+----------------------------+
+|  Index  | Name                       |
++---------+----------------------------+
+|    0    | reset_all                  |
+|    1    | reset_object_position      |
++---------+----------------------------+
+
+[INFO] Recorder Manager:  <RecorderManager> contains 0 active terms.
++---------------------+
+| Active Recorder Terms |
++-----------+---------+
+|   Index   | Name    |
++-----------+---------+
++-----------+---------+
+
+[INFO] Action Manager:  <ActionManager> contains 2 active terms.
++------------------------------------+
+|   Active Action Terms (shape: 8)   |
++-------+----------------+-----------+
+| Index | Name           | Dimension |
++-------+----------------+-----------+
+|   0   | arm_action     |         7 |
+|   1   | gripper_action |         1 |
++-------+----------------+-----------+
+
+[INFO] Observation Manager: <ObservationManager> contains 1 groups.
++-----------------------------------------------------------+
+| Active Observation Terms in Group: 'policy' (shape: (36,)) |
++----------+-------------------------------------+----------+
+|  Index   | Name                                |  Shape   |
++----------+-------------------------------------+----------+
+|    0     | joint_pos                           |   (9,)   |
+|    1     | joint_vel                           |   (9,)   |
+|    2     | object_position                     |   (3,)   |
+|    3     | target_object_position              |   (7,)   |
+|    4     | actions                             |   (8,)   |
++----------+-------------------------------------+----------+
+
+[INFO] Termination Manager:  <TerminationManager> contains 2 active terms.
++------------------------------------+
+|      Active Termination Terms      |
++-------+-----------------+----------+
+| Index | Name            | Time Out |
++-------+-----------------+----------+
+|   0   | time_out        |   True   |
+|   1   | object_dropping |  False   |
++-------+-----------------+----------+
+
+[INFO] Reward Manager:  <RewardManager> contains 6 active terms.
++-----------------------------------------------------+
+|                 Active Reward Terms                 |
++-------+-----------------------------------+---------+
+| Index | Name                              |  Weight |
++-------+-----------------------------------+---------+
+|   0   | reaching_object                   |     1.0 |
+|   1   | lifting_object                    |    15.0 |
+|   2   | object_goal_tracking              |    16.0 |
+|   3   | object_goal_tracking_fine_grained |     5.0 |
+|   4   | action_rate                       | -0.0001 |
+|   5   | joint_vel                         | -0.0001 |
++-------+-----------------------------------+---------+
+
+[INFO] Curriculum Manager:  <CurriculumManager> contains 2 active terms.
++--------------------------+
+| Active Curriculum Terms  |
++---------+----------------+
+|  Index  | Name           |
++---------+----------------+
+|    0    | action_rate    |
+|    1    | joint_vel      |
++---------+----------------+
+
+[INFO]: Completed setting up the environment...
+[INFO] step_dt=20.0ms max_episode_length=250 obs={'policy': (36,)} act=8
+[INFO] obs terms=['joint_pos', 'joint_vel', 'object_position', 'target_object_position', 'actions'] last_action=applied
+2026-11-15T10:43:01Z [6,145ms] [Warning] [omni.physx.fabric.plugin] FabricManager::initializePointInstancer mismatched prototypes on point instancer: /Visuals/Command/body_pose.
+2026-11-15T10:43:01Z [6,145ms] [Warning] [omni.physx.fabric.plugin] FabricManager::initializePointInstancer mismatched prototypes on point instancer: /Visuals/Command/goal_pose.
+[chunk] delay=20ms drop=0.0 seed=1 episodes=1024 success=97.9% [96.9%, 98.7%] early_term=2.4% median_min_dist=0.005m
+[chunk] delay=40ms drop=0.0 seed=1 episodes=1024 success=42.8% [39.8%, 45.8%] early_term=13.4% median_min_dist=0.024m
+[chunk] delay=60ms drop=0.0 seed=1 episodes=1024 success=14.3% [12.2%, 16.5%] early_term=26.2% median_min_dist=0.308m
+[chunk] delay=80ms drop=0.0 seed=1 episodes=1024 success=4.4% [3.3%, 5.8%] early_term=25.9% median_min_dist=0.336m
+[chunk] delay=100ms drop=0.0 seed=1 episodes=1024 success=1.6% [1.0%, 2.5%] early_term=27.8% median_min_dist=0.355m
+[chunk] delay=20ms drop=0.0 seed=1 episodes=1024 success=99.8% [99.3%, 99.9%] early_term=0.1% median_min_dist=0.002m
+[chunk] delay=40ms drop=0.0 seed=1 episodes=1024 success=92.8% [91.0%, 94.2%] early_term=1.0% median_min_dist=0.004m
+[chunk] delay=60ms drop=0.0 seed=1 episodes=1024 success=34.7% [31.8%, 37.6%] early_term=10.0% median_min_dist=0.060m
+[chunk] delay=80ms drop=0.0 seed=1 episodes=1024 success=9.1% [7.5%, 11.0%] early_term=22.6% median_min_dist=0.303m
+[chunk] delay=100ms drop=0.0 seed=1 episodes=1024 success=2.5% [1.7%, 3.7%] early_term=23.3% median_min_dist=0.333m
+[chunk] delay=20ms drop=0.0 seed=1 episodes=1024 success=79.6% [77.0%, 81.9%] early_term=2.0% median_min_dist=0.007m
+[chunk] delay=40ms drop=0.0 seed=1 episodes=1024 success=94.9% [93.4%, 96.1%] early_term=2.5% median_min_dist=0.005m
+[chunk] delay=60ms drop=0.0 seed=1 episodes=1024 success=81.3% [78.8%, 83.6%] early_term=6.4% median_min_dist=0.012m
+[chunk] delay=80ms drop=0.0 seed=1 episodes=1024 success=37.4% [34.5%, 40.4%] early_term=10.1% median_min_dist=0.030m
+[chunk] delay=100ms drop=0.0 seed=1 episodes=1024 success=12.3% [10.4%, 14.5%] early_term=14.6% median_min_dist=0.314m
+[chunk] delay=20ms drop=0.0 seed=1 episodes=1024 success=27.0% [24.3%, 29.8%] early_term=3.8% median_min_dist=0.279m
+[chunk] delay=40ms drop=0.0 seed=1 episodes=1024 success=56.2% [53.2%, 59.3%] early_term=7.3% median_min_dist=0.015m
+[chunk] delay=60ms drop=0.0 seed=1 episodes=1024 success=65.0% [62.1%, 67.9%] early_term=6.8% median_min_dist=0.013m
+[chunk] delay=80ms drop=0.0 seed=1 episodes=1024 success=55.2% [52.1%, 58.2%] early_term=10.0% median_min_dist=0.018m
+[chunk] delay=100ms drop=0.0 seed=1 episodes=1024 success=20.6% [18.2%, 23.2%] early_term=8.9% median_min_dist=0.217m
+[chunk] delay=20ms drop=0.0 seed=1 episodes=1024 success=3.0% [2.1%, 4.3%] early_term=3.1% median_min_dist=0.370m
+[chunk] delay=40ms drop=0.0 seed=1 episodes=1024 success=9.4% [7.7%, 11.3%] early_term=5.0% median_min_dist=0.343m
+[chunk] delay=60ms drop=0.0 seed=1 episodes=1024 success=20.0% [17.7%, 22.6%] early_term=6.6% median_min_dist=0.312m
+[chunk] delay=80ms drop=0.0 seed=1 episodes=1024 success=26.9% [24.2%, 29.7%] early_term=9.3% median_min_dist=0.250m
+[chunk] delay=100ms drop=0.0 seed=1 episodes=1024 success=22.7% [20.2%, 25.3%] early_term=11.9% median_min_dist=0.235m
+[chunk] delay=20ms drop=0.0 seed=1 episodes=1024 success=0.5% [0.2%, 1.1%] early_term=5.2% median_min_dist=0.375m
+[chunk] delay=40ms drop=0.0 seed=1 episodes=1024 success=2.6% [1.8%, 3.8%] early_term=2.9% median_min_dist=0.358m
+[chunk] delay=60ms drop=0.0 seed=1 episodes=1024 success=3.8% [2.8%, 5.2%] early_term=4.0% median_min_dist=0.367m
+[chunk] delay=80ms drop=0.0 seed=1 episodes=1024 success=7.4% [6.0%, 9.2%] early_term=6.7% median_min_dist=0.343m
+[chunk] delay=100ms drop=0.0 seed=1 episodes=1024 success=8.5% [6.9%, 10.4%] early_term=11.0% median_min_dist=0.300m
+[chunk] delay=20ms drop=0.0 seed=1 episodes=1024 success=0.2% [0.1%, 0.7%] early_term=9.6% median_min_dist=0.378m
+[chunk] delay=40ms drop=0.0 seed=1 episodes=1024 success=0.5% [0.2%, 1.1%] early_term=4.4% median_min_dist=0.365m
+[chunk] delay=60ms drop=0.0 seed=1 episodes=1024 success=2.1% [1.4%, 3.2%] early_term=5.2% median_min_dist=0.364m
+[chunk] delay=80ms drop=0.0 seed=1 episodes=1024 success=1.8% [1.1%, 2.8%] early_term=6.9% median_min_dist=0.347m
+[chunk] delay=100ms drop=0.0 seed=1 episodes=1024 success=2.8% [2.0%, 4.0%] early_term=11.3% median_min_dist=0.344m
+[chunk] delay=20ms drop=0.0 seed=1 episodes=1024 success=0.0% [0.0%, 0.4%] early_term=6.4% median_min_dist=0.374m
+[chunk] delay=40ms drop=0.0 seed=1 episodes=1024 success=0.0% [0.0%, 0.4%] early_term=4.8% median_min_dist=0.369m
+[chunk] delay=60ms drop=0.0 seed=1 episodes=1024 success=0.7% [0.3%, 1.4%] early_term=4.3% median_min_dist=0.362m
+[chunk] delay=80ms drop=0.0 seed=1 episodes=1024 success=0.9% [0.5%, 1.7%] early_term=6.2% median_min_dist=0.363m
+[chunk] delay=100ms drop=0.0 seed=1 episodes=1024 success=1.5% [0.9%, 2.4%] early_term=7.9% median_min_dist=0.352m
+[chunk] delay=20ms drop=0.0 seed=1 episodes=1024 success=0.1% [0.0%, 0.6%] early_term=5.2% median_min_dist=0.379m
+[chunk] delay=40ms drop=0.0 seed=1 episodes=1024 success=0.4% [0.2%, 1.0%] early_term=5.2% median_min_dist=0.372m
+[chunk] delay=60ms drop=0.0 seed=1 episodes=1024 success=0.5% [0.2%, 1.1%] early_term=6.5% median_min_dist=0.383m
+[chunk] delay=80ms drop=0.0 seed=1 episodes=1024 success=0.7% [0.3%, 1.4%] early_term=8.1% median_min_dist=0.371m
+[chunk] delay=100ms drop=0.0 seed=1 episodes=1024 success=1.1% [0.6%, 1.9%] early_term=8.2% median_min_dist=0.368m
+[INFO][AppLauncher]: Using device: cuda:0
+[INFO][AppLauncher]: Loading experience file: /home/hsgawbi/isaaclab_ws/IsaacLab/apps/isaaclab.python.headless.kit
+Loading user config located at: '/home/hsgawbi/irc2026/.venv-isaacsim/lib/python3.11/site-packages/isaacsim/kit/data/Kit/Isaac-Sim/5.1/user.config.json'
+[Info] [carb] Logging to file: /home/hsgawbi/irc2026/.venv-isaacsim/lib/python3.11/site-packages/isaacsim/kit/logs/Kit/Isaac-Sim/5.1/kit_20261115_194901.log
+2026-11-15T10:49:01Z [56ms] [Warning] [omni.usd_config.extension] Enable omni.materialx.libs extension to use MaterialX
+2026-11-15T10:49:02Z [358ms] [Warning] [carb] Acquiring non optional plugin interface which is not listed as dependency: [omni::physx::IPhysxBenchmarks v1.0] (plugin: <default plugin>), by client: omni.physics.physx.plugin. Add it to CARB_PLUGIN_IMPL_DEPS() macro of a client.
+2026-11-15T10:49:02Z [363ms] [Warning] [omni.isaac.dynamic_control] omni.isaac.dynamic_control is deprecated as of Isaac Sim 4.5. No action is needed from end-users.
+2026-11-15T10:49:03Z [2,196ms] [Warning] [gpu.foundation.plugin] Skipping unsupported non-NVIDIA GPU: AMD Radeon 890M Graphics (RADV GFX1150)
+2026-11-15T10:49:03Z [2,196ms] [Warning] [gpu.foundation.plugin] Skipping unsupported non-NVIDIA GPU: AMD Radeon 890M Graphics (RADV GFX1150)
+
+|---------------------------------------------------------------------------------------------|
+| Driver Version: 580.178.04    | Graphics API: Vulkan
+|=============================================================================================|
+| GPU | Name                             | Active | LDA | GPU Memory | Vendor-ID | LUID       |
+|     |                                  |        |     |            | Device-ID | UUID       |
+|     |                                  |        |     |            | Bus-ID    |            |
+|---------------------------------------------------------------------------------------------|
+| 0   | NVIDIA GeForce RTX 5070 Laptop.. | Yes: 0 |     | 8151    MB | 10de      | 0          |
+|     |                                  |        |     |            | 2d18      | 40939022.. |
+|     |                                  |        |     |            | 4         |            |
+|---------------------------------------------------------------------------------------------|
+| 1   | AMD Radeon 890M Graphics (RADV.. |        |     | 10705   MB | 1002      | 0          |
+|     |                                  |        |     |            | 150e      | 00000000.. |
+|     |                                  |        |     |            | 5         |            |
+|=============================================================================================|
+| OS: 24.04.5 LTS (Noble Numbat) ubuntu, Version: 24.04.5, Kernel: 7.0.0-43-generic
+| XServer Vendor: The X.Org Foundation, XServer Version: 12101011 (1.21.1.11)
+| Processor: AMD Ryzen AI 9 365 w/ Radeon 880M
+| Cores: 10 | Logical Cores: 20
+|---------------------------------------------------------------------------------------------|
+| Total Memory (MB): 31093 | Free Memory: 24631
+| Total Page/Swap (MB): 8191 | Free Page/Swap: 8191
+|---------------------------------------------------------------------------------------------|
+2026-11-15T10:49:04Z [2,374ms] [Warning] [gpu.foundation.plugin] CPU performance profile is set to powersave. This profile sets the CPU to the lowest frequency reducing performance.
+2026-11-15T10:49:04Z [2,387ms] [Warning] [gpu.foundation.plugin] PCIe link width current (8) and maximum (16) for device 0 don't match.
+2026-11-15T10:49:04Z [2,387ms] [Warning] [gpu.foundation.plugin] IOMMU is enabled.
+2026-11-15T10:49:04Z [2,387ms] [Warning] [gpu.foundation.plugin] Detected IOMMU is enabled. Running CUDA peer-to-peer bandwidth and latency validation.
+Unidirectional P2P=Enabled Bandwidth (P2P Writes) Matrix (GB/s)
+   D\D     0 
+     0 318.65 
+P2P=Enabled Latency (P2P Writes) Matrix (us)
+   GPU     0 
+     0   2.09 
+
+   CPU     0 
+     0   2.11 
+[INFO]: Parsing configuration from: isaaclab_tasks.manager_based.manipulation.lift.config.franka.joint_pos_env_cfg:FrankaCubeLiftEnvCfg_PLAY
+
+[36m======================================================================================[0m
+[36m[1m[INFO][IsaacLab]: Logging to file: /tmp/isaaclab/logs/isaaclab_2026-11-15_19-49-04.log[0m
+[36m======================================================================================[0m
+
+[33m19:49:04 [simulation_context.py] WARNING: The `enable_external_forces_every_iteration` parameter in the PhysxCfg is set to False. If you are experiencing noisy velocities, consider enabling this flag. You may need to slightly increase the number of velocity iterations (setting it to 1 or 2 rather than 0), together with this flag, to improve the accuracy of velocity updates.[0m
+[INFO]: Base environment:
+	Environment device    : cuda:0
+	Environment seed      : 2
+	Physics step-size     : 0.01
+	Rendering step-size   : 0.02
+	Environment step-size : 0.02
+[INFO]: Time taken for scene creation : 2.441937 seconds
+[INFO]: Scene manager:  <class InteractiveScene>
+	Number of environments: 512
+	Environment spacing   : 2.5
+	Source prim name      : /World/envs/env_0
+	Global prim paths     : []
+	Replicate physics     : True
+[INFO]: Starting the simulation. This may take a few seconds. Please wait...
+[INFO]: Time taken for simulation start : 0.546963 seconds
+[INFO] Command Manager:  <CommandManager> contains 1 active terms.
++------------------------------------------+
+|           Active Command Terms           |
++-------+-------------+--------------------+
+| Index | Name        |        Type        |
++-------+-------------+--------------------+
+|   0   | object_pose | UniformPoseCommand |
++-------+-------------+--------------------+
+
+[INFO] Event Manager:  <EventManager> contains 1 active terms.
++--------------------------------------+
+| Active Event Terms in Mode: 'reset'  |
++---------+----------------------------+
+|  Index  | Name                       |
++---------+----------------------------+
+|    0    | reset_all                  |
+|    1    | reset_object_position      |
++---------+----------------------------+
+
+[INFO] Recorder Manager:  <RecorderManager> contains 0 active terms.
++---------------------+
+| Active Recorder Terms |
++-----------+---------+
+|   Index   | Name    |
++-----------+---------+
++-----------+---------+
+
+[INFO] Action Manager:  <ActionManager> contains 2 active terms.
++------------------------------------+
+|   Active Action Terms (shape: 8)   |
++-------+----------------+-----------+
+| Index | Name           | Dimension |
++-------+----------------+-----------+
+|   0   | arm_action     |         7 |
+|   1   | gripper_action |         1 |
++-------+----------------+-----------+
+
+[INFO] Observation Manager: <ObservationManager> contains 1 groups.
++-----------------------------------------------------------+
+| Active Observation Terms in Group: 'policy' (shape: (36,)) |
++----------+-------------------------------------+----------+
+|  Index   | Name                                |  Shape   |
++----------+-------------------------------------+----------+
+|    0     | joint_pos                           |   (9,)   |
+|    1     | joint_vel                           |   (9,)   |
+|    2     | object_position                     |   (3,)   |
+|    3     | target_object_position              |   (7,)   |
+|    4     | actions                             |   (8,)   |
++----------+-------------------------------------+----------+
+
+[INFO] Termination Manager:  <TerminationManager> contains 2 active terms.
++------------------------------------+
+|      Active Termination Terms      |
++-------+-----------------+----------+
+| Index | Name            | Time Out |
++-------+-----------------+----------+
+|   0   | time_out        |   True   |
+|   1   | object_dropping |  False   |
++-------+-----------------+----------+
+
+[INFO] Reward Manager:  <RewardManager> contains 6 active terms.
++-----------------------------------------------------+
+|                 Active Reward Terms                 |
++-------+-----------------------------------+---------+
+| Index | Name                              |  Weight |
++-------+-----------------------------------+---------+
+|   0   | reaching_object                   |     1.0 |
+|   1   | lifting_object                    |    15.0 |
+|   2   | object_goal_tracking              |    16.0 |
+|   3   | object_goal_tracking_fine_grained |     5.0 |
+|   4   | action_rate                       | -0.0001 |
+|   5   | joint_vel                         | -0.0001 |
++-------+-----------------------------------+---------+
+
+[INFO] Curriculum Manager:  <CurriculumManager> contains 2 active terms.
++--------------------------+
+| Active Curriculum Terms  |
++---------+----------------+
+|  Index  | Name           |
++---------+----------------+
+|    0    | action_rate    |
+|    1    | joint_vel      |
++---------+----------------+
+
+[INFO]: Completed setting up the environment...
+[INFO] step_dt=20.0ms max_episode_length=250 obs={'policy': (36,)} act=8
+[INFO] obs terms=['joint_pos', 'joint_vel', 'object_position', 'target_object_position', 'actions'] last_action=applied
+2026-11-15T10:49:07Z [6,226ms] [Warning] [omni.physx.fabric.plugin] FabricManager::initializePointInstancer mismatched prototypes on point instancer: /Visuals/Command/body_pose.
+2026-11-15T10:49:07Z [6,226ms] [Warning] [omni.physx.fabric.plugin] FabricManager::initializePointInstancer mismatched prototypes on point instancer: /Visuals/Command/goal_pose.
+[chunk] delay=20ms drop=0.0 seed=2 episodes=1024 success=97.6% [96.4%, 98.3%] early_term=3.1% median_min_dist=0.005m
+[chunk] delay=40ms drop=0.0 seed=2 episodes=1024 success=42.3% [39.3%, 45.3%] early_term=14.6% median_min_dist=0.027m
+[chunk] delay=60ms drop=0.0 seed=2 episodes=1024 success=14.2% [12.2%, 16.4%] early_term=24.0% median_min_dist=0.288m
+[chunk] delay=80ms drop=0.0 seed=2 episodes=1024 success=3.7% [2.7%, 5.1%] early_term=24.8% median_min_dist=0.344m
+[chunk] delay=100ms drop=0.0 seed=2 episodes=1024 success=1.3% [0.7%, 2.2%] early_term=27.1% median_min_dist=0.350m
+[chunk] delay=20ms drop=0.0 seed=2 episodes=1024 success=99.7% [99.1%, 99.9%] early_term=0.1% median_min_dist=0.002m
+[chunk] delay=40ms drop=0.0 seed=2 episodes=1024 success=92.0% [90.2%, 93.5%] early_term=1.6% median_min_dist=0.004m
+[chunk] delay=60ms drop=0.0 seed=2 episodes=1024 success=36.9% [34.0%, 39.9%] early_term=11.7% median_min_dist=0.037m
+[chunk] delay=80ms drop=0.0 seed=2 episodes=1024 success=10.4% [8.7%, 12.5%] early_term=20.5% median_min_dist=0.315m
+[chunk] delay=100ms drop=0.0 seed=2 episodes=1024 success=2.3% [1.6%, 3.5%] early_term=22.6% median_min_dist=0.343m
+[chunk] delay=20ms drop=0.0 seed=2 episodes=1024 success=77.8% [75.2%, 80.3%] early_term=1.5% median_min_dist=0.009m
+[chunk] delay=40ms drop=0.0 seed=2 episodes=1024 success=92.9% [91.1%, 94.3%] early_term=2.6% median_min_dist=0.006m
+[chunk] delay=60ms drop=0.0 seed=2 episodes=1024 success=80.3% [77.7%, 82.6%] early_term=5.6% median_min_dist=0.012m
+[chunk] delay=80ms drop=0.0 seed=2 episodes=1024 success=36.9% [34.0%, 39.9%] early_term=12.2% median_min_dist=0.031m
+[chunk] delay=100ms drop=0.0 seed=2 episodes=1024 success=12.6% [10.7%, 14.8%] early_term=12.9% median_min_dist=0.302m
+[chunk] delay=20ms drop=0.0 seed=2 episodes=1024 success=26.5% [23.9%, 29.3%] early_term=4.5% median_min_dist=0.291m
+[chunk] delay=40ms drop=0.0 seed=2 episodes=1024 success=60.8% [57.8%, 63.8%] early_term=6.2% median_min_dist=0.014m
+[chunk] delay=60ms drop=0.0 seed=2 episodes=1024 success=66.1% [63.2%, 68.9%] early_term=6.7% median_min_dist=0.012m
+[chunk] delay=80ms drop=0.0 seed=2 episodes=1024 success=52.1% [49.0%, 55.1%] early_term=10.1% median_min_dist=0.019m
+[chunk] delay=100ms drop=0.0 seed=2 episodes=1024 success=24.3% [21.8%, 27.0%] early_term=9.7% median_min_dist=0.070m
+[chunk] delay=20ms drop=0.0 seed=2 episodes=1024 success=2.8% [2.0%, 4.0%] early_term=4.7% median_min_dist=0.370m
+[chunk] delay=40ms drop=0.0 seed=2 episodes=1024 success=10.9% [9.2%, 13.0%] early_term=5.9% median_min_dist=0.345m
+[chunk] delay=60ms drop=0.0 seed=2 episodes=1024 success=21.5% [19.1%, 24.1%] early_term=7.3% median_min_dist=0.299m
+[chunk] delay=80ms drop=0.0 seed=2 episodes=1024 success=24.2% [21.7%, 26.9%] early_term=7.0% median_min_dist=0.265m
+[chunk] delay=100ms drop=0.0 seed=2 episodes=1024 success=21.4% [19.0%, 24.0%] early_term=11.6% median_min_dist=0.234m
+[chunk] delay=20ms drop=0.0 seed=2 episodes=1024 success=0.4% [0.2%, 1.0%] early_term=6.2% median_min_dist=0.380m
+[chunk] delay=40ms drop=0.0 seed=2 episodes=1024 success=2.1% [1.3%, 3.1%] early_term=3.8% median_min_dist=0.371m
+[chunk] delay=60ms drop=0.0 seed=2 episodes=1024 success=4.7% [3.6%, 6.2%] early_term=4.1% median_min_dist=0.359m
+[chunk] delay=80ms drop=0.0 seed=2 episodes=1024 success=7.5% [6.1%, 9.3%] early_term=6.9% median_min_dist=0.338m
+[chunk] delay=100ms drop=0.0 seed=2 episodes=1024 success=8.7% [7.1%, 10.6%] early_term=9.1% median_min_dist=0.319m
+[chunk] delay=20ms drop=0.0 seed=2 episodes=1024 success=0.2% [0.1%, 0.7%] early_term=10.0% median_min_dist=0.370m
+[chunk] delay=40ms drop=0.0 seed=2 episodes=1024 success=0.4% [0.2%, 1.0%] early_term=4.6% median_min_dist=0.369m
+[chunk] delay=60ms drop=0.0 seed=2 episodes=1024 success=1.9% [1.2%, 2.9%] early_term=3.2% median_min_dist=0.362m
+[chunk] delay=80ms drop=0.0 seed=2 episodes=1024 success=2.1% [1.4%, 3.2%] early_term=7.2% median_min_dist=0.345m
+[chunk] delay=100ms drop=0.0 seed=2 episodes=1024 success=4.4% [3.3%, 5.8%] early_term=11.0% median_min_dist=0.336m
+[chunk] delay=20ms drop=0.0 seed=2 episodes=1024 success=0.0% [0.0%, 0.4%] early_term=6.1% median_min_dist=0.385m
+[chunk] delay=40ms drop=0.0 seed=2 episodes=1024 success=0.0% [0.0%, 0.4%] early_term=3.2% median_min_dist=0.375m
+[chunk] delay=60ms drop=0.0 seed=2 episodes=1024 success=0.6% [0.3%, 1.3%] early_term=4.9% median_min_dist=0.364m
+[chunk] delay=80ms drop=0.0 seed=2 episodes=1024 success=0.8% [0.4%, 1.5%] early_term=7.5% median_min_dist=0.354m
+[chunk] delay=100ms drop=0.0 seed=2 episodes=1024 success=1.4% [0.8%, 2.3%] early_term=7.8% median_min_dist=0.359m
+[chunk] delay=20ms drop=0.0 seed=2 episodes=1024 success=0.0% [0.0%, 0.4%] early_term=5.9% median_min_dist=0.374m
+[chunk] delay=40ms drop=0.0 seed=2 episodes=1024 success=0.0% [0.0%, 0.4%] early_term=5.8% median_min_dist=0.374m
+[chunk] delay=60ms drop=0.0 seed=2 episodes=1024 success=0.9% [0.5%, 1.7%] early_term=6.2% median_min_dist=0.369m
+[chunk] delay=80ms drop=0.0 seed=2 episodes=1024 success=0.3% [0.1%, 0.9%] early_term=7.3% median_min_dist=0.374m
+[chunk] delay=100ms drop=0.0 seed=2 episodes=1024 success=0.7% [0.3%, 1.4%] early_term=10.1% median_min_dist=0.368m
+[INFO][AppLauncher]: Using device: cuda:0
+[INFO][AppLauncher]: Loading experience file: /home/hsgawbi/isaaclab_ws/IsaacLab/apps/isaaclab.python.headless.kit
+Loading user config located at: '/home/hsgawbi/irc2026/.venv-isaacsim/lib/python3.11/site-packages/isaacsim/kit/data/Kit/Isaac-Sim/5.1/user.config.json'
+[Info] [carb] Logging to file: /home/hsgawbi/irc2026/.venv-isaacsim/lib/python3.11/site-packages/isaacsim/kit/logs/Kit/Isaac-Sim/5.1/kit_20261115_195443.log
+2026-11-15T10:54:43Z [56ms] [Warning] [omni.usd_config.extension] Enable omni.materialx.libs extension to use MaterialX
+2026-11-15T10:54:44Z [364ms] [Warning] [carb] Acquiring non optional plugin interface which is not listed as dependency: [omni::physx::IPhysxBenchmarks v1.0] (plugin: <default plugin>), by client: omni.physics.physx.plugin. Add it to CARB_PLUGIN_IMPL_DEPS() macro of a client.
+2026-11-15T10:54:44Z [369ms] [Warning] [omni.isaac.dynamic_control] omni.isaac.dynamic_control is deprecated as of Isaac Sim 4.5. No action is needed from end-users.
+2026-11-15T10:54:45Z [2,162ms] [Warning] [gpu.foundation.plugin] Skipping unsupported non-NVIDIA GPU: AMD Radeon 890M Graphics (RADV GFX1150)
+2026-11-15T10:54:45Z [2,162ms] [Warning] [gpu.foundation.plugin] Skipping unsupported non-NVIDIA GPU: AMD Radeon 890M Graphics (RADV GFX1150)
+
+|---------------------------------------------------------------------------------------------|
+| Driver Version: 580.178.04    | Graphics API: Vulkan
+|=============================================================================================|
+| GPU | Name                             | Active | LDA | GPU Memory | Vendor-ID | LUID       |
+|     |                                  |        |     |            | Device-ID | UUID       |
+|     |                                  |        |     |            | Bus-ID    |            |
+|---------------------------------------------------------------------------------------------|
+| 0   | NVIDIA GeForce RTX 5070 Laptop.. | Yes: 0 |     | 8151    MB | 10de      | 0          |
+|     |                                  |        |     |            | 2d18      | 40939022.. |
+|     |                                  |        |     |            | 4         |            |
+|---------------------------------------------------------------------------------------------|
+| 1   | AMD Radeon 890M Graphics (RADV.. |        |     | 10705   MB | 1002      | 0          |
+|     |                                  |        |     |            | 150e      | 00000000.. |
+|     |                                  |        |     |            | 5         |            |
+|=============================================================================================|
+| OS: 24.04.5 LTS (Noble Numbat) ubuntu, Version: 24.04.5, Kernel: 7.0.0-43-generic
+| XServer Vendor: The X.Org Foundation, XServer Version: 12101011 (1.21.1.11)
+| Processor: AMD Ryzen AI 9 365 w/ Radeon 880M
+| Cores: 10 | Logical Cores: 20
+|---------------------------------------------------------------------------------------------|
+| Total Memory (MB): 31093 | Free Memory: 24759
+| Total Page/Swap (MB): 8191 | Free Page/Swap: 8191
+|---------------------------------------------------------------------------------------------|
+2026-11-15T10:54:46Z [2,351ms] [Warning] [gpu.foundation.plugin] CPU performance profile is set to powersave. This profile sets the CPU to the lowest frequency reducing performance.
+2026-11-15T10:54:46Z [2,379ms] [Warning] [gpu.foundation.plugin] PCIe link width current (8) and maximum (16) for device 0 don't match.
+2026-11-15T10:54:46Z [2,379ms] [Warning] [gpu.foundation.plugin] IOMMU is enabled.
+2026-11-15T10:54:46Z [2,380ms] [Warning] [gpu.foundation.plugin] Detected IOMMU is enabled. Running CUDA peer-to-peer bandwidth and latency validation.
+Unidirectional P2P=Enabled Bandwidth (P2P Writes) Matrix (GB/s)
+   D\D     0 
+     0 318.23 
+P2P=Enabled Latency (P2P Writes) Matrix (us)
+   GPU     0 
+     0   2.09 
+
+   CPU     0 
+     0   3.17 
+[INFO]: Parsing configuration from: isaaclab_tasks.manager_based.manipulation.lift.config.franka.joint_pos_env_cfg:FrankaCubeLiftEnvCfg_PLAY
+
+[36m======================================================================================[0m
+[36m[1m[INFO][IsaacLab]: Logging to file: /tmp/isaaclab/logs/isaaclab_2026-11-15_19-54-46.log[0m
+[36m======================================================================================[0m
+
+[33m19:54:46 [simulation_context.py] WARNING: The `enable_external_forces_every_iteration` parameter in the PhysxCfg is set to False. If you are experiencing noisy velocities, consider enabling this flag. You may need to slightly increase the number of velocity iterations (setting it to 1 or 2 rather than 0), together with this flag, to improve the accuracy of velocity updates.[0m
+[INFO]: Base environment:
+	Environment device    : cuda:0
+	Environment seed      : 3
+	Physics step-size     : 0.01
+	Rendering step-size   : 0.02
+	Environment step-size : 0.02
+[INFO]: Time taken for scene creation : 2.393577 seconds
+[INFO]: Scene manager:  <class InteractiveScene>
+	Number of environments: 512
+	Environment spacing   : 2.5
+	Source prim name      : /World/envs/env_0
+	Global prim paths     : []
+	Replicate physics     : True
+[INFO]: Starting the simulation. This may take a few seconds. Please wait...
+[INFO]: Time taken for simulation start : 0.527454 seconds
+[INFO] Command Manager:  <CommandManager> contains 1 active terms.
++------------------------------------------+
+|           Active Command Terms           |
++-------+-------------+--------------------+
+| Index | Name        |        Type        |
++-------+-------------+--------------------+
+|   0   | object_pose | UniformPoseCommand |
++-------+-------------+--------------------+
+
+[INFO] Event Manager:  <EventManager> contains 1 active terms.
++--------------------------------------+
+| Active Event Terms in Mode: 'reset'  |
++---------+----------------------------+
+|  Index  | Name                       |
++---------+----------------------------+
+|    0    | reset_all                  |
+|    1    | reset_object_position      |
++---------+----------------------------+
+
+[INFO] Recorder Manager:  <RecorderManager> contains 0 active terms.
++---------------------+
+| Active Recorder Terms |
++-----------+---------+
+|   Index   | Name    |
++-----------+---------+
++-----------+---------+
+
+[INFO] Action Manager:  <ActionManager> contains 2 active terms.
++------------------------------------+
+|   Active Action Terms (shape: 8)   |
++-------+----------------+-----------+
+| Index | Name           | Dimension |
++-------+----------------+-----------+
+|   0   | arm_action     |         7 |
+|   1   | gripper_action |         1 |
++-------+----------------+-----------+
+
+[INFO] Observation Manager: <ObservationManager> contains 1 groups.
++-----------------------------------------------------------+
+| Active Observation Terms in Group: 'policy' (shape: (36,)) |
++----------+-------------------------------------+----------+
+|  Index   | Name                                |  Shape   |
++----------+-------------------------------------+----------+
+|    0     | joint_pos                           |   (9,)   |
+|    1     | joint_vel                           |   (9,)   |
+|    2     | object_position                     |   (3,)   |
+|    3     | target_object_position              |   (7,)   |
+|    4     | actions                             |   (8,)   |
++----------+-------------------------------------+----------+
+
+[INFO] Termination Manager:  <TerminationManager> contains 2 active terms.
++------------------------------------+
+|      Active Termination Terms      |
++-------+-----------------+----------+
+| Index | Name            | Time Out |
++-------+-----------------+----------+
+|   0   | time_out        |   True   |
+|   1   | object_dropping |  False   |
++-------+-----------------+----------+
+
+[INFO] Reward Manager:  <RewardManager> contains 6 active terms.
++-----------------------------------------------------+
+|                 Active Reward Terms                 |
++-------+-----------------------------------+---------+
+| Index | Name                              |  Weight |
++-------+-----------------------------------+---------+
+|   0   | reaching_object                   |     1.0 |
+|   1   | lifting_object                    |    15.0 |
+|   2   | object_goal_tracking              |    16.0 |
+|   3   | object_goal_tracking_fine_grained |     5.0 |
+|   4   | action_rate                       | -0.0001 |
+|   5   | joint_vel                         | -0.0001 |
++-------+-----------------------------------+---------+
+
+[INFO] Curriculum Manager:  <CurriculumManager> contains 2 active terms.
++--------------------------+
+| Active Curriculum Terms  |
++---------+----------------+
+|  Index  | Name           |
++---------+----------------+
+|    0    | action_rate    |
+|    1    | joint_vel      |
++---------+----------------+
+
+[INFO]: Completed setting up the environment...
+[INFO] step_dt=20.0ms max_episode_length=250 obs={'policy': (36,)} act=8
+[INFO] obs terms=['joint_pos', 'joint_vel', 'object_position', 'target_object_position', 'actions'] last_action=applied
+2026-11-15T10:54:49Z [6,164ms] [Warning] [omni.physx.fabric.plugin] FabricManager::initializePointInstancer mismatched prototypes on point instancer: /Visuals/Command/goal_pose.
+2026-11-15T10:54:49Z [6,164ms] [Warning] [omni.physx.fabric.plugin] FabricManager::initializePointInstancer mismatched prototypes on point instancer: /Visuals/Command/body_pose.
+[chunk] delay=20ms drop=0.0 seed=3 episodes=1024 success=98.2% [97.2%, 98.9%] early_term=2.6% median_min_dist=0.005m
+[chunk] delay=40ms drop=0.0 seed=3 episodes=1024 success=37.5% [34.6%, 40.5%] early_term=14.4% median_min_dist=0.033m
+[chunk] delay=60ms drop=0.0 seed=3 episodes=1024 success=12.2% [10.3%, 14.4%] early_term=26.5% median_min_dist=0.307m
+[chunk] delay=80ms drop=0.0 seed=3 episodes=1024 success=3.5% [2.6%, 4.8%] early_term=26.1% median_min_dist=0.339m
+[chunk] delay=100ms drop=0.0 seed=3 episodes=1024 success=1.2% [0.7%, 2.0%] early_term=26.9% median_min_dist=0.350m
+[chunk] delay=20ms drop=0.0 seed=3 episodes=1024 success=99.6% [99.0%, 99.8%] early_term=0.1% median_min_dist=0.002m
+[chunk] delay=40ms drop=0.0 seed=3 episodes=1024 success=93.6% [91.9%, 94.9%] early_term=1.4% median_min_dist=0.005m
+[chunk] delay=60ms drop=0.0 seed=3 episodes=1024 success=39.4% [36.4%, 42.4%] early_term=10.0% median_min_dist=0.031m
+[chunk] delay=80ms drop=0.0 seed=3 episodes=1024 success=10.0% [8.3%, 11.9%] early_term=21.6% median_min_dist=0.307m
+[chunk] delay=100ms drop=0.0 seed=3 episodes=1024 success=1.8% [1.1%, 2.8%] early_term=22.9% median_min_dist=0.327m
+[chunk] delay=20ms drop=0.0 seed=3 episodes=1024 success=77.2% [74.6%, 79.7%] early_term=1.8% median_min_dist=0.008m
+[chunk] delay=40ms drop=0.0 seed=3 episodes=1024 success=92.7% [90.9%, 94.1%] early_term=1.5% median_min_dist=0.006m
+[chunk] delay=60ms drop=0.0 seed=3 episodes=1024 success=81.2% [78.7%, 83.5%] early_term=6.0% median_min_dist=0.012m
+[chunk] delay=80ms drop=0.0 seed=3 episodes=1024 success=33.1% [30.3%, 36.0%] early_term=11.8% median_min_dist=0.037m
+[chunk] delay=100ms drop=0.0 seed=3 episodes=1024 success=11.1% [9.3%, 13.2%] early_term=14.4% median_min_dist=0.303m
+[chunk] delay=20ms drop=0.0 seed=3 episodes=1024 success=26.8% [24.1%, 29.6%] early_term=4.8% median_min_dist=0.285m
+[chunk] delay=40ms drop=0.0 seed=3 episodes=1024 success=56.1% [53.0%, 59.1%] early_term=6.5% median_min_dist=0.016m
+[chunk] delay=60ms drop=0.0 seed=3 episodes=1024 success=65.7% [62.8%, 68.6%] early_term=7.2% median_min_dist=0.014m
+[chunk] delay=80ms drop=0.0 seed=3 episodes=1024 success=53.7% [50.6%, 56.7%] early_term=8.1% median_min_dist=0.018m
+[chunk] delay=100ms drop=0.0 seed=3 episodes=1024 success=20.7% [18.3%, 23.3%] early_term=8.9% median_min_dist=0.230m
+[chunk] delay=20ms drop=0.0 seed=3 episodes=1024 success=3.7% [2.7%, 5.1%] early_term=2.2% median_min_dist=0.370m
+[chunk] delay=40ms drop=0.0 seed=3 episodes=1024 success=10.2% [8.5%, 12.2%] early_term=5.7% median_min_dist=0.350m
+[chunk] delay=60ms drop=0.0 seed=3 episodes=1024 success=18.8% [16.6%, 21.4%] early_term=6.6% median_min_dist=0.316m
+[chunk] delay=80ms drop=0.0 seed=3 episodes=1024 success=26.6% [23.9%, 29.4%] early_term=8.9% median_min_dist=0.256m
+[chunk] delay=100ms drop=0.0 seed=3 episodes=1024 success=19.8% [17.5%, 22.4%] early_term=13.4% median_min_dist=0.234m
+[chunk] delay=20ms drop=0.0 seed=3 episodes=1024 success=0.3% [0.1%, 0.9%] early_term=5.2% median_min_dist=0.383m
+[chunk] delay=40ms drop=0.0 seed=3 episodes=1024 success=2.1% [1.3%, 3.1%] early_term=3.4% median_min_dist=0.372m
+[chunk] delay=60ms drop=0.0 seed=3 episodes=1024 success=3.8% [2.8%, 5.2%] early_term=3.6% median_min_dist=0.368m
+[chunk] delay=80ms drop=0.0 seed=3 episodes=1024 success=9.1% [7.5%, 11.0%] early_term=7.2% median_min_dist=0.344m
+[chunk] delay=100ms drop=0.0 seed=3 episodes=1024 success=9.3% [7.6%, 11.2%] early_term=10.4% median_min_dist=0.306m
+[chunk] delay=20ms drop=0.0 seed=3 episodes=1024 success=0.1% [0.0%, 0.6%] early_term=7.8% median_min_dist=0.376m
+[chunk] delay=40ms drop=0.0 seed=3 episodes=1024 success=0.8% [0.4%, 1.5%] early_term=3.8% median_min_dist=0.367m
+[chunk] delay=60ms drop=0.0 seed=3 episodes=1024 success=1.6% [1.0%, 2.5%] early_term=5.4% median_min_dist=0.365m
+[chunk] delay=80ms drop=0.0 seed=3 episodes=1024 success=2.3% [1.6%, 3.5%] early_term=6.4% median_min_dist=0.349m
+[chunk] delay=100ms drop=0.0 seed=3 episodes=1024 success=2.5% [1.7%, 3.7%] early_term=13.4% median_min_dist=0.335m
+[chunk] delay=20ms drop=0.0 seed=3 episodes=1024 success=0.0% [0.0%, 0.4%] early_term=5.6% median_min_dist=0.376m
+[chunk] delay=40ms drop=0.0 seed=3 episodes=1024 success=0.1% [0.0%, 0.6%] early_term=4.5% median_min_dist=0.371m
+[chunk] delay=60ms drop=0.0 seed=3 episodes=1024 success=0.3% [0.1%, 0.9%] early_term=4.3% median_min_dist=0.370m
+[chunk] delay=80ms drop=0.0 seed=3 episodes=1024 success=1.4% [0.8%, 2.3%] early_term=7.4% median_min_dist=0.356m
+[chunk] delay=100ms drop=0.0 seed=3 episodes=1024 success=1.2% [0.7%, 2.0%] early_term=9.5% median_min_dist=0.344m
+[chunk] delay=20ms drop=0.0 seed=3 episodes=1024 success=0.0% [0.0%, 0.4%] early_term=7.3% median_min_dist=0.375m
+[chunk] delay=40ms drop=0.0 seed=3 episodes=1024 success=0.0% [0.0%, 0.4%] early_term=3.4% median_min_dist=0.383m
+[chunk] delay=60ms drop=0.0 seed=3 episodes=1024 success=1.1% [0.6%, 1.9%] early_term=6.6% median_min_dist=0.377m
+[chunk] delay=80ms drop=0.0 seed=3 episodes=1024 success=0.3% [0.1%, 0.9%] early_term=8.5% median_min_dist=0.377m
+[chunk] delay=100ms drop=0.0 seed=3 episodes=1024 success=0.4% [0.2%, 1.0%] early_term=9.8% median_min_dist=0.371m

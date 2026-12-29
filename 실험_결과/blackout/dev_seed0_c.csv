@@ -1,0 +1,5 @@
+arm,kind,D,W,L,onset_max,seed,thresh_m,episodes,successes,success_rate,ci95_low,ci95_high,early_term_rate,median_t_succ,hit_rate,down_frac,mean_age_down,local_chunks,frozen_frac,hold_drift_rad
+local:2:0,local,2,0,100,56,0,0.02,1024,979,0.9561,0.9417,0.967,0.0234,49,1.0,0.4068,2.48,52050,0.0,0.0
+fore:2:25:25,fore,2,25,100,56,0,0.02,1024,974,0.9512,0.9362,0.9628,0.0225,50,1.0,0.4064,2.87,50317,0.0,0.0
+local:2:25,local,2,25,100,56,0,0.02,1024,951,0.9287,0.9113,0.9429,0.0205,78,1.0,0.4057,5.61,38354,0.0,0.0
+local:2:10,local,2,10,100,56,0,0.02,1024,958,0.9355,0.9188,0.949,0.0342,51,1.0,0.4083,2.98,46967,0.0,0.0

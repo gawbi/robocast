@@ -1,0 +1,172 @@
+[INFO][AppLauncher]: Using device: cuda:0
+[INFO][AppLauncher]: Loading experience file: /home/hsgawbi/isaaclab_ws/IsaacLab/apps/isaaclab.python.headless.kit
+Loading user config located at: '/home/hsgawbi/irc2026/.venv-isaacsim/lib/python3.11/site-packages/isaacsim/kit/data/Kit/Isaac-Sim/5.1/user.config.json'
+[Info] [carb] Logging to file: /home/hsgawbi/irc2026/.venv-isaacsim/lib/python3.11/site-packages/isaacsim/kit/logs/Kit/Isaac-Sim/5.1/kit_20261208_040218.log
+2026-12-07T19:02:18Z [57ms] [Warning] [omni.usd_config.extension] Enable omni.materialx.libs extension to use MaterialX
+2026-12-07T19:02:18Z [357ms] [Warning] [carb] Acquiring non optional plugin interface which is not listed as dependency: [omni::physx::IPhysxBenchmarks v1.0] (plugin: <default plugin>), by client: omni.physics.physx.plugin. Add it to CARB_PLUGIN_IMPL_DEPS() macro of a client.
+2026-12-07T19:02:18Z [362ms] [Warning] [omni.isaac.dynamic_control] omni.isaac.dynamic_control is deprecated as of Isaac Sim 4.5. No action is needed from end-users.
+2026-12-07T19:02:20Z [2,127ms] [Warning] [gpu.foundation.plugin] Skipping unsupported non-NVIDIA GPU: AMD Radeon 890M Graphics (RADV GFX1150)
+2026-12-07T19:02:20Z [2,127ms] [Warning] [gpu.foundation.plugin] Skipping unsupported non-NVIDIA GPU: AMD Radeon 890M Graphics (RADV GFX1150)
+
+|---------------------------------------------------------------------------------------------|
+| Driver Version: 580.178.04    | Graphics API: Vulkan
+|=============================================================================================|
+| GPU | Name                             | Active | LDA | GPU Memory | Vendor-ID | LUID       |
+|     |                                  |        |     |            | Device-ID | UUID       |
+|     |                                  |        |     |            | Bus-ID    |            |
+|---------------------------------------------------------------------------------------------|
+| 0   | NVIDIA GeForce RTX 5070 Laptop.. | Yes: 0 |     | 8151    MB | 10de      | 0          |
+|     |                                  |        |     |            | 2d18      | 40939022.. |
+|     |                                  |        |     |            | 4         |            |
+|---------------------------------------------------------------------------------------------|
+| 1   | AMD Radeon 890M Graphics (RADV.. |        |     | 10705   MB | 1002      | 0          |
+|     |                                  |        |     |            | 150e      | 00000000.. |
+|     |                                  |        |     |            | 5         |            |
+|=============================================================================================|
+| OS: 24.04.5 LTS (Noble Numbat) ubuntu, Version: 24.04.5, Kernel: 7.0.0-44-generic
+| XServer Vendor: The X.Org Foundation, XServer Version: 12101011 (1.21.1.11)
+| Processor: AMD Ryzen AI 9 365 w/ Radeon 880M
+| Cores: 10 | Logical Cores: 20
+|---------------------------------------------------------------------------------------------|
+| Total Memory (MB): 31092 | Free Memory: 23320
+| Total Page/Swap (MB): 8191 | Free Page/Swap: 8191
+|---------------------------------------------------------------------------------------------|
+2026-12-07T19:02:20Z [2,303ms] [Warning] [gpu.foundation.plugin] CPU performance profile is set to powersave. This profile sets the CPU to the lowest frequency reducing performance.
+2026-12-07T19:02:20Z [2,321ms] [Warning] [gpu.foundation.plugin] PCIe link width current (8) and maximum (16) for device 0 don't match.
+2026-12-07T19:02:20Z [2,321ms] [Warning] [gpu.foundation.plugin] IOMMU is enabled.
+2026-12-07T19:02:20Z [2,321ms] [Warning] [gpu.foundation.plugin] Detected IOMMU is enabled. Running CUDA peer-to-peer bandwidth and latency validation.
+Unidirectional P2P=Enabled Bandwidth (P2P Writes) Matrix (GB/s)
+   D\D     0 
+     0 318.91 
+P2P=Enabled Latency (P2P Writes) Matrix (us)
+   GPU     0 
+     0   2.09 
+
+   CPU     0 
+     0   3.68 
+[INFO]: Parsing configuration from: isaaclab_tasks.manager_based.manipulation.conveyor_pick.conveyor_env_cfg:FrankaConveyorPickEnvCfg_PLAY
+
+[36m======================================================================================[0m
+[36m[1m[INFO][IsaacLab]: Logging to file: /tmp/isaaclab/logs/isaaclab_2026-12-08_04-02-20.log[0m
+[36m======================================================================================[0m
+
+[33m04:02:20 [simulation_context.py] WARNING: The `enable_external_forces_every_iteration` parameter in the PhysxCfg is set to False. If you are experiencing noisy velocities, consider enabling this flag. You may need to slightly increase the number of velocity iterations (setting it to 1 or 2 rather than 0), together with this flag, to improve the accuracy of velocity updates.[0m
+[INFO]: Base environment:
+	Environment device    : cuda:0
+	Environment seed      : 3
+	Physics step-size     : 0.01
+	Rendering step-size   : 0.02
+	Environment step-size : 0.02
+[INFO]: Time taken for scene creation : 2.512917 seconds
+[INFO]: Scene manager:  <class InteractiveScene>
+	Number of environments: 512
+	Environment spacing   : 2.5
+	Source prim name      : /World/envs/env_0
+	Global prim paths     : []
+	Replicate physics     : True
+[INFO]: Starting the simulation. This may take a few seconds. Please wait...
+[INFO]: Time taken for simulation start : 0.563906 seconds
+[INFO] Command Manager:  <CommandManager> contains 1 active terms.
++------------------------------------------+
+|           Active Command Terms           |
++-------+-------------+--------------------+
+| Index | Name        |        Type        |
++-------+-------------+--------------------+
+|   0   | object_pose | UniformPoseCommand |
++-------+-------------+--------------------+
+
+[INFO] Event Manager:  <EventManager> contains 1 active terms.
++--------------------------------------+
+| Active Event Terms in Mode: 'reset'  |
++---------+----------------------------+
+|  Index  | Name                       |
++---------+----------------------------+
+|    0    | reset_all                  |
+|    1    | reset_object_position      |
++---------+----------------------------+
+
+[INFO] Recorder Manager:  <RecorderManager> contains 0 active terms.
++---------------------+
+| Active Recorder Terms |
++-----------+---------+
+|   Index   | Name    |
++-----------+---------+
++-----------+---------+
+
+[INFO] Action Manager:  <ActionManager> contains 2 active terms.
++------------------------------------+
+|   Active Action Terms (shape: 8)   |
++-------+----------------+-----------+
+| Index | Name           | Dimension |
++-------+----------------+-----------+
+|   0   | arm_action     |         7 |
+|   1   | gripper_action |         1 |
++-------+----------------+-----------+
+
+[INFO] Observation Manager: <ObservationManager> contains 1 groups.
++-----------------------------------------------------------+
+| Active Observation Terms in Group: 'policy' (shape: (36,)) |
++----------+-------------------------------------+----------+
+|  Index   | Name                                |  Shape   |
++----------+-------------------------------------+----------+
+|    0     | joint_pos                           |   (9,)   |
+|    1     | joint_vel                           |   (9,)   |
+|    2     | object_position                     |   (3,)   |
+|    3     | target_object_position              |   (7,)   |
+|    4     | actions                             |   (8,)   |
++----------+-------------------------------------+----------+
+
+[INFO] Termination Manager:  <TerminationManager> contains 4 active terms.
++------------------------------------+
+|      Active Termination Terms      |
++-------+-----------------+----------+
+| Index | Name            | Time Out |
++-------+-----------------+----------+
+|   0   | time_out        |   True   |
+|   1   | object_dropping |  False   |
+|   2   | part_left_zone  |  False   |
+|   3   | part_fell_off   |  False   |
++-------+-----------------+----------+
+
+[INFO] Reward Manager:  <RewardManager> contains 6 active terms.
++-----------------------------------------------------+
+|                 Active Reward Terms                 |
++-------+-----------------------------------+---------+
+| Index | Name                              |  Weight |
++-------+-----------------------------------+---------+
+|   0   | reaching_object                   |     1.0 |
+|   1   | lifting_object                    |    15.0 |
+|   2   | object_goal_tracking              |    16.0 |
+|   3   | object_goal_tracking_fine_grained |     5.0 |
+|   4   | action_rate                       | -0.0001 |
+|   5   | joint_vel                         | -0.0001 |
++-------+-----------------------------------+---------+
+
+[INFO] Curriculum Manager:  <CurriculumManager> contains 2 active terms.
++--------------------------+
+| Active Curriculum Terms  |
++---------+----------------+
+|  Index  | Name           |
++---------+----------------+
+|    0    | action_rate    |
+|    1    | joint_vel      |
++---------+----------------+
+
+[INFO]: Completed setting up the environment...
+[INFO] step_dt=20.0ms max_episode_length=250 seed=3 onset_max=126
+2026-12-07T19:02:24Z [6,029ms] [Warning] [omni.physx.fabric.plugin] FabricManager::initializePointInstancer mismatched prototypes on point instancer: /Visuals/Command/body_pose.
+2026-12-07T19:02:24Z [6,029ms] [Warning] [omni.physx.fabric.plugin] FabricManager::initializePointInstancer mismatched prototypes on point instancer: /Visuals/Command/goal_pose.
+[ride] L=0 seed=3 episodes=1024 success=100.0% [99.6%, 100.0%] median_t=117 early=0.0% hit=0.0% age_down=0.00 local_chunks=0 drift=0.000rad
+[ride] L=25 seed=3 episodes=1024 success=99.8% [99.3%, 99.9%] median_t=117 early=0.2% hit=100.0% age_down=13.00 local_chunks=0 drift=0.000rad
+[brake] L=25 seed=3 episodes=1024 success=77.4% [74.8%, 79.9%] median_t=151 early=22.6% hit=100.0% age_down=12.93 local_chunks=0 drift=0.036rad
+[local:2:0] L=25 seed=3 episodes=1024 success=100.0% [99.6%, 100.0%] median_t=116 early=0.0% hit=100.0% age_down=2.40 local_chunks=12288 drift=0.000rad
+[ride] L=50 seed=3 episodes=1024 success=95.5% [94.1%, 96.6%] median_t=131 early=4.5% hit=100.0% age_down=25.43 local_chunks=0 drift=0.000rad
+[brake] L=50 seed=3 episodes=1024 success=48.5% [45.5%, 51.6%] median_t=-1 early=51.5% hit=100.0% age_down=25.11 local_chunks=0 drift=0.032rad
+[local:2:25] L=50 seed=3 episodes=1024 success=100.0% [99.6%, 100.0%] median_t=117 early=0.0% hit=100.0% age_down=8.70 local_chunks=12288 drift=0.000rad
+[fore:2:25:50] L=50 seed=3 episodes=1024 success=100.0% [99.6%, 100.0%] median_t=116 early=0.0% hit=100.0% age_down=2.95 local_chunks=24547 drift=0.000rad
+[local:2:0] L=50 seed=3 episodes=1024 success=100.0% [99.6%, 100.0%] median_t=116 early=0.0% hit=100.0% age_down=2.46 local_chunks=25600 drift=0.000rad
+[ride] L=100 seed=3 episodes=1024 success=72.9% [70.1%, 75.6%] median_t=186 early=27.1% hit=100.0% age_down=49.29 local_chunks=0 drift=0.000rad
+[brake] L=100 seed=3 episodes=1024 success=46.1% [43.1%, 49.2%] median_t=-1 early=53.9% hit=100.0% age_down=48.34 local_chunks=0 drift=0.023rad
+[local:2:25] L=100 seed=3 episodes=1024 success=99.9% [99.4%, 100.0%] median_t=117 early=0.1% hit=100.0% age_down=5.60 local_chunks=37921 drift=0.000rad
+[fore:2:25:50] L=100 seed=3 episodes=1024 success=99.9% [99.4%, 100.0%] median_t=116 early=0.1% hit=100.0% age_down=2.73 local_chunks=50176 drift=0.000rad
+[local:2:0] L=100 seed=3 episodes=1024 success=100.0% [99.6%, 100.0%] median_t=117 early=0.0% hit=100.0% age_down=2.48 local_chunks=51200 drift=0.000rad

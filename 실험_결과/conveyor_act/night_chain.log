@@ -1,0 +1,39 @@
+after_stage2 ended 12-07 22:20:10
+D=3 (0.06초): 지연을 모르는 로봇의 성공률이 처음으로 10% 아래가 되는 격자값
+   0스텝 0.00초  모름 3072/3072 = 100.0%   앎 3072/3072 = 100.0%
+   1스텝 0.02초  모름 3037/3072 = 98.9%   앎 3072/3072 = 100.0%
+   2스텝 0.04초  모름 1651/3072 = 53.7%   앎 3072/3072 = 100.0%
+   3스텝 0.06초  모름 0/3072 = 0.0%   앎 3072/3072 = 100.0%
+   4스텝 0.08초  모름 0/3072 = 0.0%   앎 3072/3072 = 100.0%
+   5스텝 0.10초  모름 0/3072 = 0.0%   앎 2934/3072 = 95.5%
+   6스텝 0.12초  모름 0/3072 = 0.0%   앎 1403/3072 = 45.7%
+   8스텝 0.16초  모름 0/3072 = 0.0%   앎 0/3072 = 0.0%
+  10스텝 0.20초  모름 0/3072 = 0.0%   앎 4/3072 = 0.1%
+  12스텝 0.24초  모름 0/3072 = 0.0%   앎 92/3072 = 3.0%
+  15스텝 0.30초  모름 0/3072 = 0.0%   앎 7/3072 = 0.2%
+shoot start D=3 22:20:10
+[RENDER] delay=60ms assume=true chunk_H=32 seed=0 min_dist=0.000m success=True t_succ=111 ended=(250, False) frames=6
+[RENDER] delay=60ms assume=true chunk_H=32 seed=0 min_dist=0.000m success=True t_succ=111 ended=(250, False) frames=2
+[RENDER] delay=60ms assume=0 chunk_H=32 seed=0 min_dist=0.321m success=False t_succ=-1 ended=(139, True) frames=154
+[RENDER] delay=0ms assume=0 chunk_H=32 seed=0 min_dist=0.001m success=True t_succ=107 ended=None frames=200
+[RENDER] delay=60ms assume=true chunk_H=32 seed=0 min_dist=0.000m success=True t_succ=111 ended=None frames=200
+[RENDER] blackout=2.00s onset=10 arm=brake chunk_H=32 seed=0 min_dist=0.323m success=False t_succ=-1 ended=(138, True) frames=153
+[RENDER] blackout=2.00s onset=10 arm=local:2:25 chunk_H=32 seed=0 min_dist=0.000m success=True t_succ=110 ended=(250, False) frames=265
+[RENDER] blackout=2.00s onset=10 arm=fore:2:25:50 chunk_H=32 seed=0 min_dist=0.000m success=True t_succ=109 ended=(250, False) frames=265
+[RENDER] delay=0ms assume=0 chunk_H=32 seed=0 min_dist=0.001m success=True t_succ=107 ended=None frames=200
+[RENDER] delay=60ms assume=0 chunk_H=32 seed=0 min_dist=0.321m success=False t_succ=-1 ended=(139, True) frames=154
+done 22:30:51
+shoot done 22:30:51
+[지연 묶음] 쓴 시드 0 | 시드 0: 다른 장면 0개
+  lc_delay0: 지연 없음 | 측정 3072/3072 = 100.0% (다수 결과 성공) | 장면 결과 성공 | 일치
+  lc_delay_unknown: 지연 3스텝, 모름 | 측정 0/3072 = 0.0% (다수 결과 실패) | 장면 결과 실패 | 일치
+  lc_delay_known: 지연 3스텝, 앎 | 측정 3072/3072 = 100.0% (다수 결과 성공) | 장면 결과 성공 | 일치
+  lc_hd_delay0: 지연 없음(큰 화면) | 측정 3072/3072 = 100.0% (다수 결과 성공) | 장면 결과 성공 | 일치
+  lc_hd_delay_unknown: 지연 3스텝, 모름(큰 화면) | 측정 0/3072 = 0.0% (다수 결과 실패) | 장면 결과 실패 | 일치
+[끊김 묶음] 쓴 시드 0 | 시드 0: 다른 장면 0개
+  lc_blackout_brake: 끊김 2초, 시작 5~15스텝, 그 자리에 멈춤 | 측정 0/264 = 0.0% (다수 결과 실패) | 장면 결과 실패 | 일치
+  lc_blackout_local: 끊김 2초, 시작 5~15스텝, 내장 AI(예보 없음) | 측정 264/264 = 100.0% (다수 결과 성공) | 장면 결과 성공 | 일치
+  lc_blackout_fore: 끊김 2초, 시작 5~15스텝, 내장 AI(예보) | 측정 264/264 = 100.0% (다수 결과 성공) | 장면 결과 성공 | 일치
+scenes checked 22:30:52
+replicates start 12-07 22:30:52
+night chain done 12-08 07:12:24

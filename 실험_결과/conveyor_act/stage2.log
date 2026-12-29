@@ -1,0 +1,24 @@
+v0 done 20:32:58
+v0 dev [chunk] delay=0ms drop=0.0 seed=0 episodes=1024 success=100.0% [99.6%, 100.0%] early_term=0.0% median_min_dist=0.006m
+round 1 done 21:02:27
+[chunk] delay=0ms drop=0.0 seed=0 episodes=1024 success=100.0% [99.6%, 100.0%] early_term=0.0% median_min_dist=0.004m
+[chunk] delay=40ms drop=0.0 seed=0 episodes=1024 success=41.4% [38.4%, 44.4%] early_term=57.4% median_min_dist=0.241m
+[chunk] delay=100ms drop=0.0 seed=0 episodes=1024 success=0.0% [0.0%, 0.4%] early_term=100.0% median_min_dist=0.328m
+[chunk] delay=200ms drop=0.0 seed=0 episodes=1024 success=0.0% [0.0%, 0.4%] early_term=100.0% median_min_dist=0.328m
+[chunk] delay=300ms drop=0.0 seed=0 episodes=1024 success=0.0% [0.0%, 0.4%] early_term=100.0% median_min_dist=0.337m
+[chunk] delay=0ms drop=0.0 seed=0 episodes=1024 success=100.0% [99.6%, 100.0%] early_term=0.0% median_min_dist=0.004m
+[chunk] delay=40ms drop=0.0 seed=0 episodes=1024 success=100.0% [99.6%, 100.0%] early_term=0.0% median_min_dist=0.004m
+[chunk] delay=100ms drop=0.0 seed=0 episodes=1024 success=99.9% [99.4%, 100.0%] early_term=0.0% median_min_dist=0.005m
+[chunk] delay=200ms drop=0.0 seed=0 episodes=1024 success=80.5% [77.9%, 82.8%] early_term=15.0% median_min_dist=0.004m
+[chunk] delay=300ms drop=0.0 seed=0 episodes=1024 success=21.6% [19.2%, 24.2%] early_term=56.4% median_min_dist=0.241m
+round 2 done 21:42:40
+[chunk] delay=0ms drop=0.0 seed=0 episodes=1024 success=100.0% [99.6%, 100.0%] early_term=0.0% median_min_dist=0.002m
+[chunk] delay=40ms drop=0.0 seed=0 episodes=1024 success=53.4% [50.4%, 56.5%] early_term=46.0% median_min_dist=0.006m
+[chunk] delay=100ms drop=0.0 seed=0 episodes=1024 success=0.0% [0.0%, 0.4%] early_term=100.0% median_min_dist=0.341m
+[chunk] delay=200ms drop=0.0 seed=0 episodes=1024 success=0.0% [0.0%, 0.4%] early_term=100.0% median_min_dist=0.336m
+[chunk] delay=300ms drop=0.0 seed=0 episodes=1024 success=0.0% [0.0%, 0.4%] early_term=100.0% median_min_dist=0.340m
+[chunk] delay=0ms drop=0.0 seed=0 episodes=1024 success=100.0% [99.6%, 100.0%] early_term=0.0% median_min_dist=0.002m
+[chunk] delay=40ms drop=0.0 seed=0 episodes=1024 success=100.0% [99.6%, 100.0%] early_term=0.0% median_min_dist=0.002m
+[chunk] delay=100ms drop=0.0 seed=0 episodes=1024 success=95.8% [94.4%, 96.9%] early_term=4.2% median_min_dist=0.004m
+[chunk] delay=200ms drop=0.0 seed=0 episodes=1024 success=0.1% [0.0%, 0.6%] early_term=99.9% median_min_dist=0.336m
+[chunk] delay=300ms drop=0.0 seed=0 episodes=1024 success=0.2% [0.1%, 0.7%] early_term=99.8% median_min_dist=0.334m

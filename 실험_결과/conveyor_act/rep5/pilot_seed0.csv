@@ -1,0 +1,2 @@
+arm,kind,D,W,L,onset_max,seed,thresh_m,episodes,successes,success_rate,ci95_low,ci95_high,early_term_rate,median_t_succ,hit_rate,down_frac,mean_age_down,local_chunks,frozen_frac,hold_drift_rad
+ride,ride,0,0,0,100,0,0.02,1024,1024,1.0,0.9963,1.0,0.0,115,0.0,0.0,0.0,0,0.0,0.0

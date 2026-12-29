@@ -1,0 +1,15 @@
+mode,adapt_c,last_action,delay_steps,delay_ms,drop,seed,thresh_m,episodes,successes,success_rate,ci95_low,ci95_high,early_term_rate,median_min_dist_m
+chunk,assume:0,applied,0,0,0.0,0,0.02,1024,1018,0.9941,0.9873,0.9973,0.001,0.0021
+chunk,assume:0,applied,1,20,0.0,0,0.02,1024,878,0.8574,0.8347,0.8775,0.0166,0.0035
+chunk,assume:0,applied,2,40,0.0,0,0.02,1024,465,0.4541,0.4238,0.4847,0.0811,0.027
+chunk,assume:0,applied,3,60,0.0,0,0.02,1024,124,0.1211,0.1025,0.1425,0.0947,0.3425
+chunk,assume:0,applied,5,100,0.0,0,0.02,1024,7,0.0068,0.0033,0.014,0.1172,0.3699
+chunk,assume:0,applied,8,160,0.0,0,0.02,1024,0,0.0,0.0,0.0037,0.0986,0.3501
+chunk,assume:0,applied,10,200,0.0,0,0.02,1024,0,0.0,0.0,0.0037,0.0947,0.3687
+chunk,assume:true,applied,0,0,0.0,0,0.02,1024,1011,0.9873,0.9784,0.9926,0.0,0.0021
+chunk,assume:true,applied,1,20,0.0,0,0.02,1024,1007,0.9834,0.9736,0.9896,0.0049,0.0024
+chunk,assume:true,applied,2,40,0.0,0,0.02,1024,911,0.8896,0.869,0.9074,0.3633,0.0073
+chunk,assume:true,applied,3,60,0.0,0,0.02,1024,231,0.2256,0.201,0.2522,0.1602,0.3091
+chunk,assume:true,applied,5,100,0.0,0,0.02,1024,16,0.0156,0.0096,0.0252,0.1338,0.3391
+chunk,assume:true,applied,8,160,0.0,0,0.02,1024,6,0.0059,0.0027,0.0127,0.0195,0.3788
+chunk,assume:true,applied,10,200,0.0,0,0.02,1024,21,0.0205,0.0135,0.0311,0.0195,0.3755

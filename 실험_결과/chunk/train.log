@@ -1,0 +1,10 @@
+[train] data T=1000 N=2048 obs=36 act=8 H=16 train_samples=1844000 iters=9040
+[train] epoch 5/40 train_loss=0.0305 val(정규화 MSE) j=0:0.0091 j=1~3:0.0230 j=4~7:0.0285 j=8~15:0.0305
+[train] epoch 10/40 train_loss=0.0272 val(정규화 MSE) j=0:0.0053 j=1~3:0.0195 j=4~7:0.0241 j=8~15:0.0272
+[train] epoch 15/40 train_loss=0.0222 val(정규화 MSE) j=0:0.0045 j=1~3:0.0179 j=4~7:0.0220 j=8~15:0.0241
+[train] epoch 20/40 train_loss=0.0259 val(정규화 MSE) j=0:0.0034 j=1~3:0.0164 j=4~7:0.0204 j=8~15:0.0223
+[train] epoch 25/40 train_loss=0.0267 val(정규화 MSE) j=0:0.0028 j=1~3:0.0159 j=4~7:0.0194 j=8~15:0.0211
+[train] epoch 30/40 train_loss=0.0211 val(정규화 MSE) j=0:0.0025 j=1~3:0.0152 j=4~7:0.0187 j=8~15:0.0204
+[train] epoch 35/40 train_loss=0.0168 val(정규화 MSE) j=0:0.0023 j=1~3:0.0149 j=4~7:0.0184 j=8~15:0.0200
+[train] epoch 40/40 train_loss=0.0266 val(정규화 MSE) j=0:0.0023 j=1~3:0.0148 j=4~7:0.0184 j=8~15:0.0200
+[train] saved results/chunk/chunk_policy.pt
